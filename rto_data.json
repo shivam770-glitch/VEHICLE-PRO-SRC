@@ -1,0 +1,100 @@
+{
+  "OD-01": {
+    "legacy_code": "OR-01",
+    "office_name": "BALASORE RTO",
+    "raw_name": "BALASORE RTO - OR1",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "OD-02": {
+    "legacy_code": "OR-02",
+    "office_name": "BHUBANESWAR RTO",
+    "raw_name": "BHUBANESWAR RTO - OR2",
+    "category": "registration_office",
+    "vahan_office_id": "1634"
+  },
+  "OD-05": {
+    "legacy_code": "OR-05",
+    "office_name": "CUTTACK RTO",
+    "raw_name": "CUTTACK RTO - OR5",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "OD-13": {
+    "legacy_code": "OR-13",
+    "office_name": "PURI RTO",
+    "raw_name": "PURI RTO - OR13",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "OD-14": {
+    "legacy_code": "OR-14",
+    "office_name": "ROURKELA RTO",
+    "raw_name": "ROURKELA RTO - OR14",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "OD-33": {
+    "legacy_code": "OD-33",
+    "office_name": "BHUBANESWAR-II RTO",
+    "raw_name": "BHUBANESWAR-II RTO - OD33",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "DL-01": {
+    "legacy_code": "DL-01",
+    "office_name": "CIVIL LINES RTO",
+    "raw_name": "CIVIL LINES RTO - DL1",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "DL-03": {
+    "legacy_code": "DL-03",
+    "office_name": "SHEIKH SARAI RTO",
+    "raw_name": "SHEIKH SARAI RTO - DL3",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "DL-04": {
+    "legacy_code": "DL-04",
+    "office_name": "JANAKPURI RTO",
+    "raw_name": "JANAKPURI RTO - DL4",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "DL-07": {
+    "legacy_code": "DL-07",
+    "office_name": "MAYUR VIHAR RTO",
+    "raw_name": "MAYUR VIHAR RTO - DL7",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "BR-01": {
+    "legacy_code": "BR-01",
+    "office_name": "PATNA RTO",
+    "raw_name": "PATNA RTO - BR1",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "BR-02": {
+    "legacy_code": "BR-02",
+    "office_name": "GAYA RTO",
+    "raw_name": "GAYA RTO - BR2",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "JH-01": {
+    "legacy_code": "JH-01",
+    "office_name": "RANCHI / KHUNTI RTO",
+    "raw_name": "RANCHI RTO - JH1",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  },
+  "JH-05": {
+    "legacy_code": "JH-05",
+    "office_name": "JAMSHEDPUR RTO",
+    "raw_name": "JAMSHEDPUR RTO - JH5",
+    "category": "registration_office",
+    "vahan_office_id": "N/A"
+  }
+}
